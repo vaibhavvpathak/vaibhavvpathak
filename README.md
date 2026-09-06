@@ -1,16 +1,112 @@
-## Hi there 👋
+# 👋 Hi, I'm Vaibhav Pathak
 
-<!--
-**vaibhavvpathak/vaibhavvpathak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Engineer | Generative AI | Machine Learning | AWS
 
-Here are some ideas to get you started:
+I’m an **AI Engineer focused on building intelligent, scalable, and production-oriented AI applications**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My work spans **Machine Learning, Deep Learning, NLP, Generative AI, LLMs, RAG, and AI application development**, with a strong foundation in cloud architecture and modern AI engineering practices.
+
+I enjoy going beyond simply using AI APIs — I focus on understanding **how models work, how AI systems are designed, and how they can be turned into reliable real-world applications.**
+
+---
+
+## 🚀 What I Work With
+
+* 🤖 Machine Learning & Deep Learning
+* 🧠 Natural Language Processing
+* 🔥 Generative AI & LLM Applications
+* 🔎 Retrieval-Augmented Generation (RAG)
+* 🤗 Hugging Face
+* 🦜 LangChain
+* ☁️ AWS
+* 🐍 Python
+* 🐳 Docker
+* 🔧 Git & GitHub
+* ⚙️ MLOps & AI Deployment
+
+---
+
+## 🧠 AI Engineering Focus
+
+```text
+Machine Learning
+      ↓
+Deep Learning
+      ↓
+NLP
+      ↓
+Transformers
+      ↓
+Large Language Models
+      ↓
+Generative AI
+      ↓
+RAG & AI Applications
+      ↓
+Production AI Systems
+```
+
+I’m particularly interested in building AI systems that combine **strong ML fundamentals with practical engineering and scalable architecture**.
+
+---
+
+## 🏆 Certifications
+
+**AWS Certified Solutions Architect – Associate**
+
+**AWS Certified AI Practitioner**
+
+**AWS Certified Cloud Practitioner**
+
+---
+
+## 🔨 Featured Projects
+
+I'm building and documenting end-to-end AI projects covering:
+
+* Neural Networks & Deep Learning
+* RNN, LSTM & GRU architectures
+* NLP & Text Classification
+* Transformers
+* Hugging Face applications
+* Generative AI
+* RAG-based applications
+* LLM-powered systems
+* AWS-based AI applications
+* Production-oriented AI & MLOps projects
+
+> Every project is built with a focus on understanding the fundamentals, writing clean code, documenting the architecture, and solving a real problem.
+
+---
+
+## 📚 Currently Exploring
+
+* Large Language Models
+* Advanced RAG architectures
+* AI Agents
+* LangChain
+* Hugging Face
+* Vector Databases
+* AWS Bedrock
+* MLOps
+* Production AI Architecture
+
+---
+
+## 📊 My Engineering Philosophy
+
+> **Don't just use AI. Understand it. Build it. Deploy it. Improve it.**
+
+I believe strong AI engineers need more than model knowledge. They need the ability to take an idea from **data → model → application → deployment → production**.
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in **AI engineering, Generative AI, LLMs, MLOps, and building ambitious AI products.**
+
+[LinkedIn](#) • [GitHub](https://github.com/vaibhavvpathak)
+
+---
+
+### ⚡ Building AI systems. Learning relentlessly. Shipping continuously.
