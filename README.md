@@ -105,7 +105,7 @@ I believe strong AI engineers need more than model knowledge. They need the abil
 
 I'm always interested in **AI engineering, Generative AI, LLMs, MLOps, and building ambitious AI products.**
 
-[LinkedIn](#) • [GitHub](https://github.com/vaibhavvpathak)
+[LinkedIn](linkedin.com/in/vaibhav-pathak-319b061b2) • [GitHub](https://github.com/vaibhavvpathak)
 
 ---
 
